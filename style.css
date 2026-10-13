@@ -217,5 +217,8 @@
     display: block;
     white-space: nowrap;
   }
-  .hero h1 em { display: inline; }
+  .hero h1 em {
+    display: block;
+    white-space: nowrap;
+  }
 }
